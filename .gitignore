@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local settings and query output
+.env
+.env.*
+*.log
+/*.json
+/work/
+/outputs/
